@@ -8,6 +8,9 @@ A proof-of-work blockchain with transactions, balances, validation, and tamper d
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-09-blockchain
+
 ## Repository structure
 - Source code: `blockchain.py`
 - `run.sh` / `test.sh` — executable entrypoints
